@@ -1,0 +1,4 @@
+/* Clean out App.css since we are using inline styles and index.css for global styles */
+.App {
+  width: 100%;
+}
